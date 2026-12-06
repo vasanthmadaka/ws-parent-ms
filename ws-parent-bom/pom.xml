@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.sarees</groupId>
+        <artifactId>ws-parent-ms</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>ws-parent-bom</artifactId>
+    <packaging>pom</packaging>
+    <name>Wholesale Sarees BOM Versions</name>
+
+    <properties>
+        <!-- Java -->
+        <java.version>21</java.version>
+
+        <!-- Frameworks -->
+        <spring-boot.version>3.5.4</spring-boot.version>
+        <spring-cloud.version>2025.0.0</spring-cloud.version>
+        <spring-security.version>6.5.1</spring-security.version>
+
+        <!-- Database and persistence -->
+        <postgresql.version>42.7.7</postgresql.version>
+        <flyway.version>11.10.4</flyway.version>
+        <hibernate.version>6.6.22.Final</hibernate.version>
+
+        <!-- Security -->
+        <keycloak-admin-client.version>26.0.5</keycloak-admin-client.version>
+        <jjwt.version>0.12.6</jjwt.version>
+
+        <!-- Utilities -->
+        <lombok.version>1.18.38</lombok.version>
+        <mapstruct.version>1.6.3</mapstruct.version>
+        <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
+        <commons-lang3.version>3.18.0</commons-lang3.version>
+        <commons-io.version>2.20.0</commons-io.version>
+        <jackson.version>2.19.1</jackson.version>
+
+        <!-- API documentation -->
+        <springdoc.version>2.8.9</springdoc.version>
+
+        <!-- Messaging and caching -->
+        <kafka.version>3.9.1</kafka.version>
+        <redis.version>3.5.4</redis.version>
+
+        <!-- Testing -->
+        <junit.version>5.12.2</junit.version>
+        <mockito.version>5.18.0</mockito.version>
+        <testcontainers.version>1.21.3</testcontainers.version>
+        <assertj.version>3.27.3</assertj.version>
+        <wiremock.version>3.13.1</wiremock.version>
+
+        <!-- Monitoring -->
+        <micrometer.version>1.15.1</micrometer.version>
+        <prometheus.version>1.3.10</prometheus.version>
+
+        <!-- Maven plugins -->
+        <maven.compiler.plugin.version>3.14.0</maven.compiler.plugin.version>
+        <spring.boot.maven.plugin.version>${spring-boot.version}</spring.boot.maven.plugin.version>
+        <maven.surefire.plugin.version>3.5.3</maven.surefire.plugin.version>
+        <maven.failsafe.plugin.version>3.5.3</maven.failsafe.plugin.version>
+        <maven.resources.plugin.version>3.3.1</maven.resources.plugin.version>
+        <maven.jar.plugin.version>3.4.2</maven.jar.plugin.version>
+        <maven.clean.plugin.version>3.4.1</maven.clean.plugin.version>
+        <maven.install.plugin.version>3.1.4</maven.install.plugin.version>
+        <maven.deploy.plugin.version>3.1.4</maven.deploy.plugin.version>
+        <maven.enforcer.plugin.version>3.5.0</maven.enforcer.plugin.version>
+        <jacoco.maven.plugin.version>0.8.13</jacoco.maven.plugin.version>
+        <maven.checkstyle.plugin.version>3.6.0</maven.checkstyle.plugin.version>
+
+        <!-- Internal libraries -->
+        <ws-infra.version>1.0.0-SNAPSHOT</ws-infra.version>
+    </properties>
+</project>
